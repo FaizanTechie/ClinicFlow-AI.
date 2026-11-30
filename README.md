@@ -160,7 +160,7 @@ npm run dev
 # Or start both concurrently:
 npm run start
 ```
-Visit `http://localhost:5173/` in your browser.
+Visit `[http://localhost:5173/](https://clinic-flow-ai-swart.vercel.app/)` in your browser.
 
 ---
 *Developed for MLH x CNP Hack Day Peshawar 2026.*
